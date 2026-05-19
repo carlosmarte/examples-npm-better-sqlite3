@@ -1,0 +1,26 @@
+{
+  "name": "examples-npm-better-sqlite3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable examples for the better-sqlite3 npm package: installation/connection smoke test plus a usecase/ folder of focused samples.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test:install": "node test-installation.mjs",
+    "usecase:basic": "node usecase/01-basic-crud.mjs",
+    "usecase:prepared": "node usecase/02-prepared-statements.mjs",
+    "usecase:transactions": "node usecase/03-transactions.mjs",
+    "usecase:joins": "node usecase/04-joins-relations.mjs",
+    "usecase:bulk": "node usecase/05-bulk-insert.mjs",
+    "usecase:json": "node usecase/06-json-queries.mjs",
+    "usecase:fts": "node usecase/07-fts-search.mjs",
+    "usecase:pragma": "node usecase/08-pragma-and-backup.mjs",
+    "usecase:all": "node run-all.mjs",
+    "clean": "rm -rf data/*.db data/*.db-* data/backup-*.db"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0"
+  }
+}
